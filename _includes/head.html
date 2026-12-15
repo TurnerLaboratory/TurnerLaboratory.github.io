@@ -1,8 +1,20 @@
-<head>
-  {% include analytics.html %}
-  {% include verification.html %}
-  {% include meta.html %}
-  {% include fonts.html %}
-  {% include styles.html %}
-  {% include scripts.html %}
+head>
+ {% include analytics.html %}
+ {% include verification.html %}
+ {% include meta.html %}
+ {% include fonts.html %}
+ {% include styles.html %}
+ {% include scripts.html %}
+
+ {% if page.url == "/" %}
+ <script type="application/ld+json">
+ {
+   "@context": "https://schema.org",
+   "@type": "WebSite",
+   "name": "Turner Lab",
+   "alternateName": "Turner Laboratory",
+   "url": "https://turnervisionlab.com/"
+ }
+ </script>
+ {% endif %}
 </head>
