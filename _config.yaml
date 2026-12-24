@@ -1,13 +1,13 @@
 # site properties and page defaults
-title: Turner Lab
-subtitle: Neural circuits and computation in the visual system
+title: TurnerLaboratory
+subtitle: 
 description:
 header: images/glom_pop_responses.png
 footer: images/natscene_heatmap.png
 
 # site social media and other links
 links:
-  email: mhturner@albany.edu
+  email: contact@TurnerLaboratory.com
   google-scholar: S_ujhOYAAAAJ
   github: TurnerLaboratory
 
