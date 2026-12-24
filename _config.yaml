@@ -1,13 +1,14 @@
 # site properties and page defaults
-title: TurnerLaboratory
-subtitle: 
+title: Turner Lab
+subtitle: The Turner laboratory at SUNY Albany
 description:
 header: images/glom_pop_responses.png
 footer: images/natscene_heatmap.png
 
 # site social media and other links
 links:
-  email: contact@TurnerLaboratory.com
+  email: mhturner@albany.edu
+  orcid: 0000-0002-4164-9995
   google-scholar: S_ujhOYAAAAJ
   github: TurnerLaboratory
 
